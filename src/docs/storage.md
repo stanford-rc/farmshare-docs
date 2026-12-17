@@ -11,7 +11,7 @@ Home directories (`~`, `$HOME`, `/home/users/$USER`) are intended for long-term 
 
 ## Scratch
 
-Each user also has a private, scratch directory (`/scratch/users/$USER`). Scratch storage is intended for short-term storage of data and is purged regularly (currently of files not modified within the last 90 days). Use scratch for *working* data that will not fit within a home directory. Clean up old files when they are no longer needed, and promptly remove important data to permanent storage. Do not attempt to circumvent limits on the lifetime of data stored there.
+Each user also has a private, scratch directory (`/scratch/users/$USER`) where they may store up to 5 TB of data (in no more than 1,000,000 files and directories). Scratch storage is intended for short-term storage of data and is purged regularly (currently of files not modified within the last 90 days). Use scratch for *working* data that will not fit within a home directory. Clean up old files when they are no longer needed, and promptly remove important data to permanent storage. Do not attempt to circumvent limits on the lifetime of data stored there.
 
 ## Class and Group Directories
 
